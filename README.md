@@ -1,6 +1,4 @@
-启动
-
-
+# 这是一个在线教学平台直播系统，可以共享白板、屏幕。
 
 执行 sql/init.sql 建库；backend/.env.example 复制为 .env，改 MySQL 密码和 JWT\_SECRET。
 

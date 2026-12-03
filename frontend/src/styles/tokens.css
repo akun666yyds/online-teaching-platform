@@ -1,0 +1,39 @@
+/* 抖音主题 · 单一设计令牌源 */
+:root {
+  /* 品牌四色 */
+  --dy-black: #000000;
+  --dy-cyan: #25f4ee;
+  --dy-magenta: #fe2c55;
+  --dy-white: #ffffff;
+
+  /* 功能色 */
+  --dy-surface: #161823;
+  --dy-surface-2: #1d1f2e;
+  --dy-input: #2f2f2f;
+  --dy-line: #2f2f2f;
+  --dy-text-secondary: #e5e5e5;
+  --dy-text-muted: #8a8a8a;
+
+  /* 透明白文字层级 */
+  --dy-t-primary: rgba(255, 255, 255, 1);
+  --dy-t-75: rgba(255, 255, 255, 0.75);
+  --dy-t-50: rgba(255, 255, 255, 0.5);
+  --dy-t-30: rgba(255, 255, 255, 0.3);
+  --dy-t-12: rgba(255, 255, 255, 0.12);
+
+  /* 签名圆角 */
+  --r-sm: 4px;
+  --r-md: 8px;
+  --r-lg: 12px;
+  --r-pill: 999px;
+
+  /* 动效节奏 */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snap: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --t-fast: 160ms;
+  --t-base: 280ms;
+  --t-slow: 520ms;
+
+  --font-ui: 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif;
+  --font-display: 'Segoe UI Semibold', 'Segoe UI', 'Microsoft YaHei', sans-serif;
+}
